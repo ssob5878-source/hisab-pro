@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101c26">
+<title>حساب برو | Hisab Pro — حاسبات مالية ذكية</title>
+<meta name="description" content="أربع حاسبات مالية عربية مجانية: ضريبة القيمة المضافة 15%، زكاة المال والذهب، الخصم والهامش الربحي. حسابات فورية على جهازك.">
+<meta property="og:title" content="حساب برو | حاسبات مالية ذكية">
+<meta property="og:description" content="احسب الضريبة والزكاة والخصم وهامش الربح بسهولة.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style.css"><script defer src="math.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#calculator">انتقل إلى الحاسبة</a>
+<header class="top"><div class="wrap head">
+<a class="brand" href="#vat" aria-label="حساب برو، الرئيسية"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" rx="13" fill="#16372f" stroke="#477e69"/><path d="M13 34V14h5v20zm9 0V23h5v11zm9 0V10h5v24z" fill="#85e0b5"/><path d="M11 38h27" stroke="#c7a67a" stroke-width="2"/></svg><span><strong>حساب<span class="accent"> برو</span></strong><small>HISAB PRO</small></span></a>
+<span class="head-note"><span class="status-dot"></span> أدوات مجانية</span>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<div class="hero-copy"><div class="eyebrow"><span class="line"></span> أرقام واضحة، قرارات أذكى</div><h1>احسبها <em>بثقة.</em></h1><p>من معاملاتك اليومية إلى تسعير منتجاتك. أربع حاسبات عملية، بلا تسجيل أو تعقيد.</p>
+<div class="hero-meta"><span>٤ حاسبات متخصصة</span><span>حساب فوري</span><span>خصوصية كاملة</span></div></div>
+<svg class="hero-art" viewBox="0 0 330 210" role="img" aria-label="رسم مالي توضيحي"><defs><linearGradient id="panel" x2="1" y2="1"><stop stop-color="#244538"/><stop offset="1" stop-color="#132932"/></linearGradient><linearGradient id="bar" x2="0" y2="1"><stop stop-color="#86dfb5"/><stop offset="1" stop-color="#2f826a"/></linearGradient></defs><g opacity=".4" stroke="#527166" fill="none"><path d="M15 180H315M15 137H315M15 94H315M15 51H315"/><path d="M45 30V190M105 30V190M165 30V190M225 30V190M285 30V190"/></g><rect x="30" y="36" width="254" height="156" rx="14" fill="url(#panel)" stroke="#568476"/><rect x="48" y="53" width="100" height="8" rx="4" fill="#4c6c63"/><rect x="48" y="69" width="59" height="4" rx="2" fill="#4c6c63"/><g fill="url(#bar)"><rect x="54" y="132" width="30" height="40" rx="4"/><rect x="99" y="110" width="30" height="62" rx="4"/><rect x="144" y="122" width="30" height="50" rx="4"/><rect x="189" y="80" width="30" height="92" rx="4"/><rect x="234" y="57" width="30" height="115" rx="4"/></g><path d="M62 119 113 98 159 108 209 65 251 42" stroke="#e3c293" fill="none" stroke-width="2.5" stroke-linejoin="round"/><circle cx="251" cy="42" r="5" fill="#e3c293"/><rect x="211" y="9" width="108" height="38" rx="8" fill="#142b2d" stroke="#a2a47a"/><path d="M225 33l7-8 7 5 10-12" stroke="#9de8bb" fill="none" stroke-width="2"/><text x="284" y="33" font-size="15" font-family="Arial" fill="#e3c293" text-anchor="middle">15%</text></svg>
+</section>
+<section class="toolchooser" aria-labelledby="tools-title">
+<div class="section-head"><div><p class="eyebrow">اختر أداتك</p><h2 id="tools-title">حاسباتك في مكان واحد</h2></div><span class="tiny">بالريال السعودي</span></div>
+<nav class="tabs" aria-label="الحاسبات المالية">
+<a class="tab active" href="#vat" data-tool="vat" aria-current="page"><span class="tile-icon blue"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7" cy="7" r="2.6"/><circle cx="17" cy="17" r="2.6"/><path d="m5 19 14-14"/></svg></span><span><strong>القيمة المضافة</strong><small>إضافة أو استخراج 15%</small></span><span class="tile-arrow">‹</span></a>
+<a class="tab" href="#zakat" data-tool="zakat"><span class="tile-icon gold"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16 7 7h10l4 9zM7 7l3 9m7-9-3 9M3 16h18v3H3z"/></svg></span><span><strong>الزكاة</strong><small>المال والذهب · 2.5%</small></span><span class="tile-arrow">‹</span></a>
+<a class="tab" href="#discount" data-tool="discount"><span class="tile-icon violet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h8l10 10-7 7L3 10z"/><circle cx="7.5" cy="8" r="1.2"/></svg></span><span><strong>الخصومات</strong><small>السعر النهائي والتوفير</small></span><span class="tile-arrow">‹</span></a>
+<a class="tab" href="#margin" data-tool="margin"><span class="tile-icon green"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16h16M8 15l4-5 4 2 5-7M16 5h5v5"/></svg></span><span><strong>الهامش الربحي</strong><small>تسعير وربح كل وحدة</small></span><span class="tile-arrow">‹</span></a>
+</nav>
+</section>
+<aside class="ad-slot top-ad" id="ad-top" aria-label="مساحة إعلانية مخصصة أعلى الحاسبة"><span>مساحة إعلانية</span><small>Banner · موضع جاهز</small></aside>
+<section id="calculator" class="calculator" aria-label="الحاسبة المختارة">
+<article class="calc-panel" data-panel="vat" id="panel-vat">
+<div class="panel-title"><div><span class="pill">الضريبة السعودية</span><h2>حاسبة ضريبة القيمة المضافة</h2><p>اختر نوع العملية وأدخل المبلغ بالريال.</p></div><span class="panel-number">01</span></div>
+<div class="calc-grid">
+<form id="vat-form" novalidate>
+<fieldset class="seg"><legend>نوع العملية</legend><label><input type="radio" name="vat-mode" value="add" checked><span>إضافة 15%</span></label><label><input type="radio" name="vat-mode" value="extract"><span>استخراج 15%</span></label></fieldset>
+<label class="field" for="vat-amount"><span id="vat-label">المبلغ قبل الضريبة</span><div class="input-box"><input id="vat-amount" inputmode="decimal" autocomplete="off" placeholder="0.00" value="100"><span>ر.س</span></div></label>
+<div class="actions"><button class="primary" type="submit">احسب الضريبة <span>←</span></button><button class="secondary" type="reset">مسح</button></div><p class="error" id="vat-error" role="alert" hidden></p>
+<p class="hint">تُطبق النسبة على السلع والخدمات الخاضعة للنسبة الأساسية فقط. <a href="https://zatca.gov.sa/ar/rulesregulations/vat/pages/about-vat.aspx" target="_blank" rel="noopener noreferrer">المصدر: هيئة الزكاة والضريبة والجمارك</a>.</p>
+</form>
+<div class="result" id="vat-result" aria-live="polite"><div class="result-head"><span>الإجمالي شامل الضريبة</span><span class="small-label">15%</span></div><div class="big"><output id="vat-total">—</output><small>ر.س</small></div><div class="divider"></div><dl><div><dt>المبلغ قبل الضريبة</dt><dd><output id="vat-net">—</output> <small>ر.س</small></dd></div><div><dt>قيمة الضريبة</dt><dd><output id="vat-tax">—</output> <small>ر.س</small></dd></div></dl><p class="result-note">حساب النسبة الأساسية واستدارة لأقرب هللة.</p></div>
+</div></article>
+<article class="calc-panel" data-panel="zakat" id="panel-zakat" hidden>
+<div class="panel-title"><div><span class="pill">2.5% · استرشادي</span><h2>حاسبة زكاة المال والذهب</h2><p>احسب النصاب على أساس 85 غرامًا من الذهب الخالص.</p></div><span class="panel-number">02</span></div>
+<div class="calc-grid">
+<form id="zakat-form" novalidate>
+<label class="field" for="zakat-cash"><span>المال الداخل في الوعاء الزكوي</span><div class="input-box"><input id="zakat-cash" inputmode="decimal" autocomplete="off" placeholder="0.00" value="0"><span>ر.س</span></div></label>
+<div class="row"><label class="field" for="zakat-gold"><span>وزن الذهب دون الأحجار</span><div class="input-box"><input id="zakat-gold" inputmode="decimal" autocomplete="off" placeholder="0" value="0"><span>غ</span></div></label><label class="field" for="zakat-karat"><span>عيار الذهب المملوك</span><select id="zakat-karat"><option value="24">24 قيراط</option><option value="22">22 قيراط</option><option value="21">21 قيراط</option><option value="18">18 قيراط</option><option value="14">14 قيراط</option><option value="10">10 قيراط</option></select></label></div>
+<label class="field" for="zakat-price"><span>سعر غرام الذهب الخالص (عيار 24) اليوم</span><div class="input-box"><input id="zakat-price" inputmode="decimal" autocomplete="off" placeholder="أدخل السعر الفعلي"><span>ر.س</span></div><small>أدخل سعر السوق يوم الزكاة؛ لا تُجلب أسعار تلقائيًا.</small></label>
+<label class="check"><input id="zakat-hawl" type="checkbox"> اكتمل حول هجري على المال المستوفي للشروط</label>
+<div class="actions"><button class="primary" type="submit">احسب النصاب والزكاة <span>←</span></button><button class="secondary" type="reset">مسح</button></div><p class="error" id="zakat-error" role="alert" hidden></p>
+<p class="hint">النموذج يضم النقد وقيمة الذهب الذي اخترت إدخاله وفق معيار الذهب الخالص. تختلف بعض الأحكام في زكاة الحلي والدين والنصاب المعتمد؛ استفتِ مختصًا عند الاشتباه. <a href="https://zatca.gov.sa/ar/HelpCenter/guidelines/Documents/ZakatyManual.pdf#page=19" target="_blank" rel="noopener noreferrer">دليل زكاتي</a>.</p>
+</form>
+<div class="result" id="zakat-result" aria-live="polite"><div class="result-head"><span>الزكاة التقديرية</span><span class="small-label">2.5%</span></div><div class="big"><output id="zakat-due">—</output><small>ر.س</small></div><div class="divider"></div><dl><div><dt>نصاب النقد وفق الذهب</dt><dd><output id="zakat-nisab">—</output> <small>ر.س</small></dd></div><div><dt>وزن الذهب الخالص</dt><dd><output id="zakat-pure">—</output> <small>غ</small></dd></div><div><dt>قيمة الذهب</dt><dd><output id="zakat-gold-value">—</output> <small>ر.س</small></dd></div><div><dt>الوعاء الإجمالي</dt><dd><output id="zakat-base">—</output> <small>ر.س</small></dd></div></dl><p class="result-note" id="zakat-note">أدخل سعر الذهب الفعلي وتحقق من الحول.</p></div>
+</div></article>
+<article class="calc-panel" data-panel="discount" id="panel-discount" hidden>
+<div class="panel-title"><div><span class="pill">عروض وتسوق</span><h2>حاسبة الخصومات والعروض</h2><p>اعرف كم ستدفع وكم ستوفر قبل الشراء.</p></div><span class="panel-number">03</span></div>
+<div class="calc-grid">
+<form id="discount-form" novalidate>
+<label class="field" for="discount-price"><span>السعر الأصلي</span><div class="input-box"><input id="discount-price" inputmode="decimal" autocomplete="off" value="250" placeholder="0.00"><span>ر.س</span></div></label>
+<label class="field" for="discount-rate"><span>نسبة الخصم (من 0 إلى 100)</span><div class="input-box"><input id="discount-rate" inputmode="decimal" autocomplete="off" value="20" placeholder="0"><span>%</span></div></label>
+<div class="chips" aria-label="خصومات سريعة"><button type="button" data-discount="10">10%</button><button type="button" data-discount="20">20%</button><button type="button" data-discount="30">30%</button><button type="button" data-discount="50">50%</button></div>
+<div class="actions"><button class="primary" type="submit">احسب الخصم <span>←</span></button><button class="secondary" type="reset">مسح</button></div><p class="error" id="discount-error" role="alert" hidden></p><p class="hint">الحساب على خصم واحد من السعر المدخل، ولا يتضمن رسوم شحن أو عروضًا إضافية.</p>
+</form>
+<div class="result" id="discount-result" aria-live="polite"><div class="result-head"><span>السعر بعد الخصم</span><span class="small-label">توفير</span></div><div class="big"><output id="discount-final">—</output><small>ر.س</small></div><div class="divider"></div><dl><div><dt>مقدار التوفير</dt><dd><output id="discount-saving">—</output> <small>ر.س</small></dd></div><div><dt>السعر الأصلي</dt><dd><output id="discount-original">—</output> <small>ر.س</small></dd></div><div><dt>نسبة الخصم</dt><dd><output id="discount-percent">—</output> <small>%</small></dd></div></dl><div class="progress" aria-hidden="true"><span id="discount-bar"></span></div><p class="result-note">الخصم = السعر الأصلي × النسبة.</p></div>
+</div></article>
+<article class="calc-panel" data-panel="margin" id="panel-margin" hidden>
+<div class="panel-title"><div><span class="pill">أداة للتجار</span><h2>حاسبة الهامش الربحي</h2><p>حدّد سعر البيع المناسب أو احسب هامشك من سعر البيع.</p></div><span class="panel-number">04</span></div>
+<div class="calc-grid">
+<form id="margin-form" novalidate>
+<fieldset class="seg"><legend>نوع العملية</legend><label><input type="radio" name="margin-mode" value="target" checked><span>سعر بيع مقترح</span></label><label><input type="radio" name="margin-mode" value="actual"><span>الهامش الفعلي</span></label></fieldset>
+<label class="field" for="margin-cost"><span>تكلفة شراء أو إنتاج الوحدة</span><div class="input-box"><input id="margin-cost" inputmode="decimal" value="80" autocomplete="off" placeholder="0.00"><span>ر.س</span></div></label>
+<label class="field" for="margin-fees"><span>مصاريف إضافية للوحدة (تغليف، عمولة، إلخ)</span><div class="input-box"><input id="margin-fees" inputmode="decimal" value="0" autocomplete="off" placeholder="0.00"><span>ر.س</span></div></label>
+<label class="field" for="margin-value"><span id="margin-label">الهامش المستهدف (أقل من 100%)</span><div class="input-box"><input id="margin-value" inputmode="decimal" value="20" autocomplete="off" placeholder="0"><span id="margin-unit">%</span></div></label>
+<div class="actions"><button class="primary" type="submit">احسب الربح <span>←</span></button><button class="secondary" type="reset">مسح</button></div><p class="error" id="margin-error" role="alert" hidden></p>
+<p class="hint">الهامش = الربح ÷ سعر البيع، وليس نسبة الزيادة على التكلفة. الربح هنا بعد التكاليف المدخلة للوحدة فقط، وقبل أي ضرائب أو مصاريف أخرى غير مدخلة.</p>
+</form>
+<div class="result" id="margin-result" aria-live="polite"><div class="result-head"><span id="margin-result-label">سعر البيع المقترح</span><span class="small-label">للوحدة</span></div><div class="big"><output id="margin-sale">—</output><small>ر.س</small></div><div class="divider"></div><dl><div><dt>إجمالي التكلفة</dt><dd><output id="margin-total-cost">—</output> <small>ر.س</small></dd></div><div><dt>صافي الربح التقديري</dt><dd><output id="margin-profit">—</output> <small>ر.س</small></dd></div><div><dt>نسبة الهامش المحققة</dt><dd><output id="margin-percent">—</output> <small>%</small></dd></div></dl><p class="result-note">السعر المقترح يُقرب للأعلى إلى أقرب هللة لتغطية الهامش المستهدف.</p></div>
+</div></article>
+<noscript><p>فعّل JavaScript لتشغيل الحاسبات محليًا.</p></noscript>
+</section>
+<aside class="ad-slot bottom-ad" id="ad-bottom" aria-label="مساحة إعلانية مخصصة أسفل الحاسبة"><span>مساحة إعلانية</span><small>Native ad · موضع جاهز</small></aside>
+<section class="trust" aria-label="معلومات الاستخدام"><span class="trust-icon" aria-hidden="true">✓</span><div><strong>حساباتك تبقى على جهازك.</strong><p>لا تسجيل ولا إرسال للمدخلات. النتائج استرشادية وليست فتوى أو استشارة مالية أو ضريبية.</p></div></section>
+</main>
+<footer class="footer"><div class="wrap foot"><div><strong>حساب برو | Hisab Pro</strong><p>حاسبات مالية ذكية للجميع</p></div><p class="copyright">© 2026 Saeed pro. جميع الحقوق محفوظة. يُمنع النسخ أو إعادة البيع أو التوزيع دون إذن خطي.</p></div></footer>
+</body></html>

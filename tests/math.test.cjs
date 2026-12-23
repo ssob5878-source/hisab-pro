@@ -1,0 +1,20 @@
+const {test}=require('node:test');
+const assert=require('node:assert/strict');
+const m=require('../math.js');
+test('Arabic and Persian numerals; decimal and grouping',()=>{
+  assert.equal(m.money('١٬٢٣٤٫٥٦'),123456n);assert.equal(m.money('۱۲۳٫۴۵'),12345n);
+  assert.equal(m.money('1,000.00'),100000n);assert.equal(m.money('.5'),50n);assert.equal(m.money('',true),0n);
+});
+test('reject invalid monetary inputs',()=>{for(const v of ['','-1','NaN','Infinity','1e4','1,23','12.345','1000000001','1abc'])assert.throws(()=>m.money(v));});
+test('VAT add 100 SAR',()=>assert.deepEqual(m.vat(10000n,'add'),{net:10000n,tax:1500n,total:11500n}));
+test('VAT extract 115 SAR',()=>assert.deepEqual(m.vat(11500n,'extract'),{net:10000n,tax:1500n,total:11500n}));
+test('VAT rounding, zero and conservation',()=>{assert.deepEqual(m.vat(0n,'add'),{net:0n,tax:0n,total:0n});assert.equal(m.vat(10n,'add').tax,2n);for(let i=0n;i<250n;i++){const r=m.vat(i,'extract'); assert.equal(r.net+r.tax,i);}});
+test('Discount 250 at 20%',()=>assert.deepEqual(m.discount(25000n,2000n),{original:25000n,saving:5000n,final:20000n,rate:2000n}));
+test('Discount bounds',()=>{assert.equal(m.discount(155n,10000n).final,0n);assert.equal(m.discount(100n,0n).final,100n);assert.throws(()=>m.percent('100.01'));assert.throws(()=>m.discount(100n,-1n));});
+test('Zakat cash at nisab with lunar year',()=>{const r=m.zakat(3400000n,0n,24n,40000n,true);assert.equal(r.nisab,3400000n);assert.equal(r.due,85000n);});
+test('Zakat cash just below nisab',()=>assert.equal(m.zakat(3399999n,0n,24n,40000n,true).due,0n));
+test('Zakat 100g at karat 21 conversion',()=>{const r=m.zakat(0n,100000n,21n,40000n,true);assert.equal(r.pureMilli,87500n);assert.equal(r.goldValue,3500000n);assert.equal(r.due,87500n);});
+test('Zakat combined cash and gold, missing hawl and invalid price',()=>{assert.equal(m.zakat(1700000n,42500n,24n,40000n,true).due,85000n);assert.equal(m.zakat(3400000n,0n,24n,40000n,false).due,null);assert.throws(()=>m.zakat(10000n,0n,24n,0n,true));});
+test('Margin 80 cost + 20 target',()=>assert.deepEqual(m.margin(8000n,0n,2000n,'target'),{totalCost:8000n,sale:10000n,profit:2000n,marginBps:2000n}));
+test('Margin includes expenses, rounds sale upward',()=>{const r=m.margin(9900n,100n,3333n,'target');assert.equal(r.sale,15000n);assert.ok(r.profit*10000n>=r.sale*3333n);});
+test('Margin actual loss and invalid values',()=>{assert.equal(m.margin(10000n,2000n,10000n,'actual').marginBps,-2000n);assert.throws(()=>m.margin(10000n,0n,10000n,'target'));assert.throws(()=>m.margin(10000n,0n,0n,'actual'));});
