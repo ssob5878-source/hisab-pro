@@ -1,0 +1,33 @@
+{
+  "id": "/hisab-pro/",
+  "name": "حساب برو",
+  "short_name": "حساب برو",
+  "description": "حاسبات مالية عربية فورية للضريبة والزكاة والخصم وهامش الربح.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#101C26",
+  "background_color": "#0C1620",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

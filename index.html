@@ -9,9 +9,16 @@
 <meta property="og:title" content="حساب برو | حاسبات مالية ذكية">
 <meta property="og:description" content="احسب الضريبة والزكاة والخصم وهامش الربح بسهولة.">
 <meta property="og:type" content="website">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
+
 <link rel="stylesheet" href="style.css"><script defer src="math.js"></script><script defer src="app.js"></script>
 <script async src="https://ss.hokmnd.com/native.js"></script>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="حساب برو">
+<link rel="stylesheet" href="pwa.css">
+<script src="pwa.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#calculator">انتقل إلى الحاسبة</a>
@@ -19,6 +26,8 @@
 <a class="brand" href="#vat" aria-label="حساب برو، الرئيسية"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" rx="13" fill="#16372f" stroke="#477e69"/><path d="M13 34V14h5v20zm9 0V23h5v11zm9 0V10h5v24z" fill="#85e0b5"/><path d="M11 38h27" stroke="#c7a67a" stroke-width="2"/></svg><span><strong>حساب<span class="accent"> برو</span></strong><small>HISAB PRO</small></span></a>
 <span class="head-note"><span class="status-dot"></span> أدوات مجانية</span>
 </div></header>
+<div class="pwa-install-bar no-print" id="pwa-install-bar" hidden><div class="pwa-install-inner"><img src="icon-192.png" alt="" width="30" height="30"><span>أضف حساب برو إلى الشاشة الرئيسية وافتحه كتطبيق مستقل.</span><button type="button" id="pwa-install-button">تثبيت</button></div><p id="pwa-install-help" class="pwa-install-help" role="status" hidden>من قائمة المتصفح اختر تثبيت التطبيق أو إضافة إلى الشاشة الرئيسية.</p></div>
+
 <main class="wrap">
 <section class="hero">
 <div class="hero-copy"><div class="eyebrow"><span class="line"></span> أرقام واضحة، قرارات أذكى</div><h1>احسبها <em>بثقة.</em></h1><p>من معاملاتك اليومية إلى تسعير منتجاتك. أربع حاسبات عملية، بلا تسجيل أو تعقيد.</p>
